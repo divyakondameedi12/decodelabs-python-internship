@@ -38,3 +38,19 @@ float type casting, sentinel values, JSON persistence, category breakdown
 
 **How to Run:**
 python expense_tracker.py
+
+## 📁 Project 3 — Random Password Generator
+
+**Concepts Used:** import string, import secrets, ''.join(),
+entropy math E=L×log2(R), NIST 2024 guidelines, JSON persistence
+
+**Features:**
+- Cryptographically secure via secrets module (NOT random)
+- Guaranteed character types (uppercase, lowercase, digits, symbols)
+- Entropy analysis in bits with crack-time estimate
+- NIST 2024 compliant (8-64 character range)
+- O(N) efficient ''.join() — not O(N²) string concatenation
+- Generation history saved to disk
+
+**How to Run:**
+python password_generator.py
